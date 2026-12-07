@@ -244,32 +244,35 @@ cleaned = sber_data.drop(outliers.index, axis=0)
 
 В проекте использовались следующие инструменты и библиотеки:
 
-Python;
-
-Pandas;
-
-NumPy;
-
-Matplotlib;
-
-Seaborn;
-
-Jupyter Notebook.
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
 ## Установка и запуск проекта
 
-Клонируйте репозиторий:
+### 1. Клонирование репозитория
 
+Скопируйте репозиторий на свой компьютер, выполнив команду в терминале:
+
+```bash
 git clone https://github.com/nurgulshynybekova9-dev/DataCleaningProject.git
+```
 
-Перейдите в папку проекта:
+### 2. Переход в папку проекта
 
+Перейдите в созданную папку проекта:
+
+```bash
 cd DataCleaningProject
+```
 
-Откройте файл data_cleaning_example.ipynb в Jupyter Notebook или VS Code.
+### 3. Запуск проекта
 
-Установите необходимые библиотеки, если они ещё не установлены.
+1. Откройте файл `data_cleaning_example.ipynb` в Jupyter Notebook или VS Code.
+2. Установите необходимые библиотеки, если они ещё не установлены.
+3. Запустите ячейки ноутбука последовательно.
 
-Запустите ячейки ноутбука последовательно.
-
-### Данные для анализа: файл data/sber_data.csv, расположенный в папке data проекта.
+**Данные для анализа:** файл `data/sber_data.csv`, расположенный в папке `data` проекта.
