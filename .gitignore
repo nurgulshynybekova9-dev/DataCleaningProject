@@ -1,2 +1,5 @@
 __pycache__/
 *.py[cod]
+# Backup files
+data_cleaning_example_backup.ipynb.ipynb
+outliers_lib/find_outliers_backup.py
